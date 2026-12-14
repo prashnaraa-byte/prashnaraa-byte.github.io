@@ -31,6 +31,6 @@ export const github = {
   username: "prashnaraa-byte",
   max: 100,
   topic: "",
-  hide: ["portfolio", "Adclass", "3teamkodifinalsubmission"],
+  hide: ["portfolio", "adclass", "3teamkodifinalsubmission"],
   extraRepos: [],
 };
