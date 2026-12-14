@@ -1,7 +1,6 @@
 // Put your own text here. Key = exact GitHub repo name. Anything you leave out falls back to
 // the repo's GitHub description / README. "details" supports Markdown and is shown in the popup.
 export const overrides = {
-    // Paste this in place of the old "weather-report": { ... }, block inside overrides
     "weather-report": {
         title: "Cheonan Weather Report",
         desc: "A menu-driven Python console app that shows a 5-day forecast for Cheonan with outfit tips, weather scores and temperature statistics.",
@@ -27,18 +26,31 @@ The forecast is stored as a list of dictionaries, one for each day. A separate f
 ## What I learned
 This was one of my first complete Python programs. Splitting it into small functions, one for each menu option, made it much easier to understand and fix. I also practiced working with lists of dictionaries, and saw how f-strings and emojis make console output friendlier. Next time I would connect it to a real weather API instead of fixed sample data.`,
     },
+    "adclass": {
+        title: "AdClass",
+        desc: "Coursework repository with Python practice programs, starting with a prime number checker.",
+        tags: ["Python"],
+        details:
+            "## What it is\nA class project repository. It currently contains `prime-number.py`, a Python program about prime numbers.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: how the program works and what concept it practiced.]",
+    },
+    // RC car: fill in, then remove the // marks at the start of each line below.
+    // "rc_car": {
+    //   title: "RC Car",
+    //   desc: "One sentence on what the car does and how it is controlled.",
+    //   tags: ["tool 1", "tool 2"],
+    // },
+};
 
-
-    // Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
-    // and they don't depend on GitHub's API. Leave repo: "" if the repo is private (the Code button is then hidden).
-    export const manualProjects = [
-        {
-            title: "WearCast (team project)",
-            desc: "A Python Telegram bot that checks the weather and air quality every morning and recommends what to wear from your own closet.",
-            tags: ["Python", "Telegram Bot API", "Weather API", "Team project"],
-            repo: "https://github.com/hwangjh0220/Autofit_teamproject",
-            live: "",
-            details: `## What it does
+// Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
+// and they don't depend on GitHub's API. Leave repo: "" if the repo is private (the Code button is then hidden).
+export const manualProjects = [
+    {
+        title: "WearCast (team project)",
+        desc: "A Python Telegram bot that checks the weather and air quality every morning and recommends what to wear from your own closet.",
+        tags: ["Python", "Telegram Bot API", "Weather API", "Team project"],
+        repo: "https://github.com/hwangjh0220/Autofit_teamproject",
+        live: "",
+        details: `## What it does
 WearCast is an automated Python project. Every morning it collects the short-term forecast from the Korea Meteorological Administration (temperature, rain type, wind speed) and air quality data from AirKorea (fine dust PM10 and ultrafine dust PM2.5). It then picks the best outfit from the user's real wardrobe and sends a morning briefing through a Telegram bot.
 
 ## Key features
@@ -58,16 +70,15 @@ WearCast is an automated Python project. Every morning it collects the short-ter
 - JSON data for the closet inventory
 
 ## My role
-[Implemented the Telegram bot notification module (notifier.py) to send AI outfit recommendations to the group chat using a bot token and chat ID, with sensitive tokens externalized to .env.]`,
-        },
-        // Paste this in place of the old Minigame { ... }, block inside manualProjects
-        {
-            title: "Game Hub (team project)",
-            desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
-            tags: ["Python", "unittest", "Git & GitHub", "Team project"],
-            repo: "https://github.com/hwangjh0220/minigame_poject",
-            live: "",
-            details: `## What it does
+[Add what you built in the team, for example the weather module, the closet filter, or the Telegram bot.]`,
+    },
+    {
+        title: "Game Hub (team project)",
+        desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
+        tags: ["Python", "unittest", "Git & GitHub", "Team project"],
+        repo: "https://github.com/hwangjh0220/minigame_poject",
+        live: "",
+        details: `## What it does
 Game Hub is a collection of console mini games that you launch from one menu (main.py). It was built as a hands-on project for practicing teamwork on GitHub. The hub includes Hangman, Rock-Paper-Scissors and Tic-Tac-Toe, with Number Baseball planned, and each game was developed by a different team member.
 
 ## My part: Tic-Tac-Toe
@@ -90,8 +101,6 @@ I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
 - ANSI escape codes for the terminal colors
 
 ## What I learned
-[I learned how to build a game as a separate module that fits into a shared hub, and how to work in a team with branches and pull requests. Writing 38 unit tests taught me to check edge cases, like invalid moves, draws and every winning line, before sharing code with teammates.]`,
-        },// Paste this in place of the old Minigame { ... }, block inside manualProjects
-
-
-    ];
+I learned how to build a game as a separate module that fits into a shared hub, and how to work in a team with branches and pull requests. Writing 38 unit tests taught me to check edge cases, like invalid moves, draws and every winning line, before sharing code with teammates.`,
+    },
+];
