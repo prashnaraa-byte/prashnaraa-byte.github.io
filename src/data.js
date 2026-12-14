@@ -17,9 +17,9 @@ export const skills = {
   Web: ["React", "Tailwind CSS", "Node.js", "HTML/CSS"],
   Tools: ["Git", "Linux", "Docker", "VS Code"],
 };
-export const experience = [
-  { title: "Role or club", org: "Organization", period: "2026", points: ["What you did, with a number if you can.", "What you shipped or learned."] },
-];
+//export const experience = [
+// { title: "Role or club", org: "Organization", period: "2026", points: ["What you did, with a number if you can.", "What you shipped or learned."] },
+//];
 export const education = [
   { school: "Korea University of Technology and Education (KOREATECH)", degree: "B.S. in Computer Engineering", period: "2024 - present" },
 ];
