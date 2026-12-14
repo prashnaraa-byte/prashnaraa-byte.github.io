@@ -8,13 +8,7 @@ export const overrides = {
         details:
             "## What it does\nA Python script (`weather_report.py`) that produces a weather report.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: where the weather data comes from and what the report shows.]",
     },
-    "adclass": {
-        title: "AdClass",
-        desc: "Coursework repository with Python practice programs, starting with a prime number checker.",
-        tags: ["Python"],
-        details:
-            "## What it is\nA class project repository. It currently contains `prime-number.py`, a Python program about prime numbers.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: how the program works and what concept it practiced.]",
-    },
+
 };
 
 // Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
