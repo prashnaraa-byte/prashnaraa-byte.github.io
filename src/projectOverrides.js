@@ -8,7 +8,11 @@ export const overrides = {
         details:
             "## What it does\nA Python script (`weather_report.py`) that produces a weather report.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: where the weather data comes from and what the report shows.]",
     },
-
+    "rc_car": {
+    title: "RC Car",
+    desc: "Your one-sentence description.",
+    tags: ["Python"],
+  },
 };
 
 // Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
@@ -51,9 +55,5 @@ WearCast is an automated Python project. Every morning it collects the short-ter
         details:
             "## What it does\n[Explain the game in 2-3 sentences.]\n\n## My role\n[What you built or worked on in the team.]\n\n## Tools used\n- [Tool 1]\n- [Tool 2]\n\n## What I learned\n[1-2 lines.]",
     },
-    "rc_car": {
-        title: "RC Car",
-        desc: "One sentence on what the car does and how it is controlled.",
-        tags: ["tool 1", "tool 2"],   // for example the board, language and app you used
-    },
+   
 ];
