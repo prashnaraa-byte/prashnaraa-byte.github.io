@@ -70,7 +70,12 @@ WearCast is an automated Python project. Every morning it collects the short-ter
 - JSON data for the closet inventory
 
 ## My role
-[For this project, I built the Telegram bot notification module (notifier.py) to deliver AI outfit recommendations to team members. I integrated the bot token and group chat ID to send messages reliably to the group chat, and secured sensitive credentials by storing tokens in a .env file.]`,
+For this project, I built the Telegram bot notification module (notifier.py) to deliver AI outfit recommendations to team members. I integrated the bot token and group chat ID to send messages reliably to the group chat, and secured sensitive credentials by storing tokens in a .env file.
+
+## What I learned
+I learned how to build a game as a separate module that fits into a shared hub, and how to work in a team with branches and pull requests. Writing 38 unit tests taught me to check edge cases, like invalid moves, draws and every winning line, before sharing code with teammates.`,
+
+
     },
     {
         title: "Game Hub (team project)",
