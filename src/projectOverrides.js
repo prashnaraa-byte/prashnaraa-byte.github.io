@@ -78,36 +78,6 @@ I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
 ## What I learned
 [Add 1-2 lines, for example about working with branches and pull requests, or testing your own code.]`,
     },// Paste this in place of the old Minigame { ... }, block inside manualProjects
-    {
-        title: "Game Hub (team project)",
-        desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
-        tags: ["Python", "unittest", "Git & GitHub", "Team project"],
-        repo: "https://github.com/hwangjh0220/minigame_poject",
-        live: "",
-        details: `## What it does
-Game Hub is a collection of console mini games that you launch from one menu (main.py). It was built as a hands-on project for practicing teamwork on GitHub. The hub includes Hangman, Rock-Paper-Scissors and Tic-Tac-Toe, with Number Baseball planned, and each game was developed by a different team member.
 
-## My part: Tic-Tac-Toe
-I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
-- A TicTacToe class that sets up the board, validates moves, and detects wins and draws.
-- 4 emoji themes (Classic, Pets, Space, Fire & Ice) and colored terminal output using ANSI color codes.
-- Random witty comments after wins, draws and moves.
-- A replay loop that keeps score across as many rounds as the players want.
-- Python standard library only, so nothing needs to be installed.
-- 38 unit tests written with unittest, covering moves, wins, draws, themes and score tracking.
-
-## Team workflow
-- Each game lived on its own feature branch and was merged through a pull request, with at least one teammate's approval.
-- Commit messages followed a shared format (feat, fix, test, docs, chore).
-- Passwords, tokens and .env files were never committed.
-
-## Tools used
-- Python and unittest
-- Git and GitHub (branches, pull requests, code review)
-- ANSI escape codes for the terminal colors
-
-## What I learned
-[Add 1-2 lines, for example about working with branches and pull requests, or testing your own code.]`,
-    },
 
 ];
