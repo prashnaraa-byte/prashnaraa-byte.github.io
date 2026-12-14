@@ -46,11 +46,11 @@ WearCast is an automated Python project. Every morning it collects the short-ter
 - JSON data for the closet inventory
 
 ## My role
-[Add what you built in the team, for example the weather module, the closet filter, or the Telegram bot.]`,
+[Implemented the Telegram bot notification module (notifier.py) to send AI outfit recommendations to the group chat using a bot token and chat ID, with sensitive tokens externalized to .env.]`,
     },
     {
         title: "Minigame (team project)",
-        desc: "[One sentence: what the minigame is and how it is played.]",
+        desc: "[WearCast is a collaborative Python automation service designed to eliminate daily outfit guesswork by pairing real-time meteorological data with AI-generated clothing recommendations. The service runs on a scheduled pipeline and delivers clean, scannable daily briefings directly to users on Telegram.]",
         tags: ["Team project"],
         repo: "https://github.com/hwangjh0220/minigame_poject",
         live: "",
