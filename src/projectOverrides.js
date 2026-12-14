@@ -51,4 +51,9 @@ WearCast is an automated Python project. Every morning it collects the short-ter
         details:
             "## What it does\n[Explain the game in 2-3 sentences.]\n\n## My role\n[What you built or worked on in the team.]\n\n## Tools used\n- [Tool 1]\n- [Tool 2]\n\n## What I learned\n[1-2 lines.]",
     },
+    "rc_car": {
+        title: "RC Car",
+        desc: "One sentence on what the car does and how it is controlled.",
+        tags: ["tool 1", "tool 2"],   // for example the board, language and app you used
+    },
 ];

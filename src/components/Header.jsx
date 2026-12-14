@@ -1,6 +1,6 @@
 import { profile } from "@/data";
 import ThemeToggle from "@/components/ui/ThemeToggle";
-const links = ["projects", "skills", "experience", "education", "contact"];
+const links = ["projects", "skills", "education", "contact"];
 export default function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-ink/10 bg-paper/90 backdrop-blur">
