@@ -76,7 +76,7 @@ I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
 - ANSI escape codes for the terminal colors
 
 ## What I learned
-[Add 1-2 lines, for example about working with branches and pull requests, or testing your own code.]`,
+[I learned how to build a game as a separate module that fits into a shared hub, and how to work in a team with branches and pull requests. Writing 38 unit tests taught me to check edge cases, like invalid moves, draws and every winning line, before sharing code with teammates.]`,
     },// Paste this in place of the old Minigame { ... }, block inside manualProjects
 
 
