@@ -9,10 +9,10 @@ export const overrides = {
             "## What it does\nA Python script (`weather_report.py`) that produces a weather report.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: where the weather data comes from and what the report shows.]",
     },
     "rc_car": {
-    title: "RC Car",
-    desc: "Your one-sentence description.",
-    tags: ["Python"],
-  },
+        title: "RC Car",
+        desc: "Your one-sentence description.",
+        tags: ["Python"],
+    },
 };
 
 // Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
@@ -46,14 +46,68 @@ WearCast is an automated Python project. Every morning it collects the short-ter
 ## My role
 [Implemented the Telegram bot notification module (notifier.py) to send AI outfit recommendations to the group chat using a bot token and chat ID, with sensitive tokens externalized to .env.]`,
     },
+    // Paste this in place of the old Minigame { ... }, block inside manualProjects
     {
-        title: "Minigame (team project)",
-        desc: "[WearCast is a collaborative Python automation service designed to eliminate daily outfit guesswork by pairing real-time meteorological data with AI-generated clothing recommendations. The service runs on a scheduled pipeline and delivers clean, scannable daily briefings directly to users on Telegram.]",
-        tags: ["Team project"],
+        title: "Game Hub (team project)",
+        desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
+        tags: ["Python", "unittest", "Git & GitHub", "Team project"],
         repo: "https://github.com/hwangjh0220/minigame_poject",
         live: "",
-        details:
-            "## What it does\n[Explain the game in 2-3 sentences.]\n\n## My role\n[What you built or worked on in the team.]\n\n## Tools used\n- [Tool 1]\n- [Tool 2]\n\n## What I learned\n[1-2 lines.]",
+        details: `## What it does
+Game Hub is a collection of console mini games that you launch from one menu (main.py). It was built as a hands-on project for practicing teamwork on GitHub. The hub includes Hangman, Rock-Paper-Scissors and Tic-Tac-Toe, with Number Baseball planned, and each game was developed by a different team member.
+
+## My part: Tic-Tac-Toe
+I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
+- A TicTacToe class that sets up the board, validates moves, and detects wins and draws.
+- 4 emoji themes (Classic, Pets, Space, Fire & Ice) and colored terminal output using ANSI color codes.
+- Random witty comments after wins, draws and moves.
+- A replay loop that keeps score across as many rounds as the players want.
+- Python standard library only, so nothing needs to be installed.
+- 38 unit tests written with unittest, covering moves, wins, draws, themes and score tracking.
+
+## Team workflow
+- Each game lived on its own feature branch and was merged through a pull request, with at least one teammate's approval.
+- Commit messages followed a shared format (feat, fix, test, docs, chore).
+- Passwords, tokens and .env files were never committed.
+
+## Tools used
+- Python and unittest
+- Git and GitHub (branches, pull requests, code review)
+- ANSI escape codes for the terminal colors
+
+## What I learned
+[Add 1-2 lines, for example about working with branches and pull requests, or testing your own code.]`,
+    },// Paste this in place of the old Minigame { ... }, block inside manualProjects
+    {
+        title: "Game Hub (team project)",
+        desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
+        tags: ["Python", "unittest", "Git & GitHub", "Team project"],
+        repo: "https://github.com/hwangjh0220/minigame_poject",
+        live: "",
+        details: `## What it does
+Game Hub is a collection of console mini games that you launch from one menu (main.py). It was built as a hands-on project for practicing teamwork on GitHub. The hub includes Hangman, Rock-Paper-Scissors and Tic-Tac-Toe, with Number Baseball planned, and each game was developed by a different team member.
+
+## My part: Tic-Tac-Toe
+I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
+- A TicTacToe class that sets up the board, validates moves, and detects wins and draws.
+- 4 emoji themes (Classic, Pets, Space, Fire & Ice) and colored terminal output using ANSI color codes.
+- Random witty comments after wins, draws and moves.
+- A replay loop that keeps score across as many rounds as the players want.
+- Python standard library only, so nothing needs to be installed.
+- 38 unit tests written with unittest, covering moves, wins, draws, themes and score tracking.
+
+## Team workflow
+- Each game lived on its own feature branch and was merged through a pull request, with at least one teammate's approval.
+- Commit messages followed a shared format (feat, fix, test, docs, chore).
+- Passwords, tokens and .env files were never committed.
+
+## Tools used
+- Python and unittest
+- Git and GitHub (branches, pull requests, code review)
+- ANSI escape codes for the terminal colors
+
+## What I learned
+[Add 1-2 lines, for example about working with branches and pull requests, or testing your own code.]`,
     },
-   
+
 ];
