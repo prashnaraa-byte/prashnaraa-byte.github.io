@@ -1,30 +1,44 @@
 // Put your own text here. Key = exact GitHub repo name. Anything you leave out falls back to
 // the repo's GitHub description / README. "details" supports Markdown and is shown in the popup.
 export const overrides = {
+    // Paste this in place of the old "weather-report": { ... }, block inside overrides
     "weather-report": {
-        title: "Weather Report",
-        desc: "A Python program that generates a weather report.",
-        tags: ["Python"],
-        details:
-            "## What it does\nA Python script (`weather_report.py`) that produces a weather report.\n\n## Tools used\n- Python\n\n## What I learned\n[Add 1-2 lines: where the weather data comes from and what the report shows.]",
-    },
-    "rc_car": {
-        title: "RC Car",
-        desc: "Your one-sentence description.",
-        tags: ["Python"],
-    },
-};
-
-// Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
-// and they don't depend on GitHub's API. Leave repo: "" if the repo is private (the Code button is then hidden).
-export const manualProjects = [
-    {
-        title: "WearCast (team project)",
-        desc: "A Python Telegram bot that checks the weather and air quality every morning and recommends what to wear from your own closet.",
-        tags: ["Python", "Telegram Bot API", "Weather API", "Team project"],
-        repo: "https://github.com/hwangjh0220/Autofit_teamproject",
-        live: "",
+        title: "Cheonan Weather Report",
+        desc: "A menu-driven Python console app that shows a 5-day forecast for Cheonan with outfit tips, weather scores and temperature statistics.",
+        tags: ["Python", "Console app"],
         details: `## What it does
+Cheonan Weather Report is a console program I wrote for a Python programming assignment. From one menu you can check today's weather, see a 5-day forecast for Cheonan, South Korea, get a weather tip and an outfit suggestion, see a star-rated weather score, read a random weather fact, and view temperature statistics.
+
+## Key features
+- A menu with 7 options that keeps running until you choose Exit, and shows a message when the input is invalid.
+- A 5-day forecast with high and low temperatures, humidity, and an emoji for each day.
+- Outfit recommendations based on the day's high temperature, and tips based on the weather.
+- A star-rating score for each day's weather.
+- Statistics: average high and low temperatures, plus the warmest and coldest days.
+- Random weather facts.
+
+## How it works
+The forecast is stored as a list of dictionaries, one for each day. A separate function handles each feature, and the menu simply calls the right one. The data is sample data, not a live weather feed.
+
+## Tools used
+- Python (standard library only, using the random module)
+- Lists and dictionaries, functions, loops, f-strings and lambda expressions
+
+## What I learned
+This was one of my first complete Python programs. Splitting it into small functions, one for each menu option, made it much easier to understand and fix. I also practiced working with lists of dictionaries, and saw how f-strings and emojis make console output friendlier. Next time I would connect it to a real weather API instead of fixed sample data.`,
+    },
+
+
+    // Projects added by hand. They are ALWAYS shown, even for private repos or repos owned by someone else,
+    // and they don't depend on GitHub's API. Leave repo: "" if the repo is private (the Code button is then hidden).
+    export const manualProjects = [
+        {
+            title: "WearCast (team project)",
+            desc: "A Python Telegram bot that checks the weather and air quality every morning and recommends what to wear from your own closet.",
+            tags: ["Python", "Telegram Bot API", "Weather API", "Team project"],
+            repo: "https://github.com/hwangjh0220/Autofit_teamproject",
+            live: "",
+            details: `## What it does
 WearCast is an automated Python project. Every morning it collects the short-term forecast from the Korea Meteorological Administration (temperature, rain type, wind speed) and air quality data from AirKorea (fine dust PM10 and ultrafine dust PM2.5). It then picks the best outfit from the user's real wardrobe and sends a morning briefing through a Telegram bot.
 
 ## Key features
@@ -45,15 +59,15 @@ WearCast is an automated Python project. Every morning it collects the short-ter
 
 ## My role
 [Implemented the Telegram bot notification module (notifier.py) to send AI outfit recommendations to the group chat using a bot token and chat ID, with sensitive tokens externalized to .env.]`,
-    },
-    // Paste this in place of the old Minigame { ... }, block inside manualProjects
-    {
-        title: "Game Hub (team project)",
-        desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
-        tags: ["Python", "unittest", "Git & GitHub", "Team project"],
-        repo: "https://github.com/hwangjh0220/minigame_poject",
-        live: "",
-        details: `## What it does
+        },
+        // Paste this in place of the old Minigame { ... }, block inside manualProjects
+        {
+            title: "Game Hub (team project)",
+            desc: "A console mini-game collection built by a team of five to practice GitHub collaboration. I built the Tic-Tac-Toe game, with emoji themes, colored output and 38 unit tests.",
+            tags: ["Python", "unittest", "Git & GitHub", "Team project"],
+            repo: "https://github.com/hwangjh0220/minigame_poject",
+            live: "",
+            details: `## What it does
 Game Hub is a collection of console mini games that you launch from one menu (main.py). It was built as a hands-on project for practicing teamwork on GitHub. The hub includes Hangman, Rock-Paper-Scissors and Tic-Tac-Toe, with Number Baseball planned, and each game was developed by a different team member.
 
 ## My part: Tic-Tac-Toe
@@ -77,7 +91,7 @@ I built the Tic-Tac-Toe game (games/tictactoe.py) and its tests:
 
 ## What I learned
 [I learned how to build a game as a separate module that fits into a shared hub, and how to work in a team with branches and pull requests. Writing 38 unit tests taught me to check edge cases, like invalid moves, draws and every winning line, before sharing code with teammates.]`,
-    },// Paste this in place of the old Minigame { ... }, block inside manualProjects
+        },// Paste this in place of the old Minigame { ... }, block inside manualProjects
 
 
-];
+    ];
